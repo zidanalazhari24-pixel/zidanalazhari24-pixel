@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 225" width="1200" height="225" role="img" aria-label="Focus Areas: Web Development, Data Science and AI/ML, Minecraft Server Development">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#171A22"/>
+      <stop offset="100%" stop-color="#101217"/>
+    </linearGradient>
+    <linearGradient id="topAccent1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF8C24"/>
+      <stop offset="100%" stop-color="#C2410C"/>
+    </linearGradient>
+    <linearGradient id="topAccent2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FDBA74"/>
+      <stop offset="50%" stop-color="#FF7A18"/>
+      <stop offset="100%" stop-color="#9A3412"/>
+    </linearGradient>
+    <linearGradient id="topAccent3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#7C2D12"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+      @keyframes dotGlow {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      .p1 { animation: dotGlow 2.4s ease-in-out infinite; }
+      .p2 { animation: dotGlow 2.4s ease-in-out infinite 0.8s; }
+      .p3 { animation: dotGlow 2.4s ease-in-out infinite 1.6s; }
+    </style>
+  </defs>
+
+  <!-- Card 1: Web Development -->
+  <g transform="translate(8, 12)">
+    <rect width="380" height="200" rx="14" fill="url(#cardBg)" stroke="#2A2F3A" stroke-width="1.2"/>
+    <rect x="24" y="0" width="332" height="3.5" rx="2" fill="url(#topAccent1)"/>
+
+    <!-- Icon box: Code brackets -->
+    <rect x="24" y="24" width="44" height="44" rx="10" fill="#1F1612" stroke="#C2410C" stroke-opacity="0.7" stroke-width="1"/>
+    <path d="M 38 39 L 31 46 L 38 53" fill="none" stroke="#FF7A18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 54 39 L 61 46 L 54 53" fill="none" stroke="#FF7A18" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="49" y1="36" x2="43" y2="56" stroke="#FDBA74" stroke-width="2" stroke-linecap="round"/>
+
+    <circle class="p1" cx="348" cy="46" r="4" fill="#FF7A18"/>
+
+    <text x="24" y="99" class="sans" font-size="18" font-weight="700" fill="#F3F4F6">Web Development</text>
+    <text x="24" y="124" class="sans" font-size="13" fill="#9CA3AF">Building clean, responsive interfaces</text>
+    <text x="24" y="142" class="sans" font-size="13" fill="#9CA3AF">and modern full-stack web projects.</text>
+
+    <!-- Bottom mini tags -->
+    <rect x="24" y="159" width="60" height="24" rx="5" fill="#1D2129" stroke="#333946" stroke-width="1"/>
+    <text x="54" y="175" text-anchor="middle" class="mono" font-size="10.5" fill="#FDBA74">HTML/CSS</text>
+    <rect x="92" y="159" width="40" height="24" rx="5" fill="#1D2129" stroke="#333946" stroke-width="1"/>
+    <text x="112" y="175" text-anchor="middle" class="mono" font-size="10.5" fill="#E5E7EB">JS</text>
+    <rect x="140" y="159" width="56" height="24" rx="5" fill="#1D2129" stroke="#333946" stroke-width="1"/>
+    <text x="168" y="175" text-anchor="middle" class="mono" font-size="10.5" fill="#E5E7EB">React</text>
+    <rect x="204" y="159" width="66" height="24" rx="5" fill="#1D2129" stroke="#333946" stroke-width="1"/>
+    <text x="237" y="175" text-anchor="middle" class="mono" font-size="10.5" fill="#E5E7EB">Next.js</text>
+  </g>
+
+  <!-- Card 2: Data Science & AI/ML -->
+  <g transform="translate(410, 12)">
+    <rect width="380" height="200" rx="14" fill="url(#cardBg)" stroke="#2A2F3A" stroke-width="1.2"/>
+    <rect x="24" y="0" width="332" height="3.5" rx="2" fill="url(#topAccent2)"/>
+
+    <!-- Icon box: Neural network nodes -->
+    <rect x="24" y="24" width="44" height="44" rx="10" fill="#1F1612" stroke="#EA580C" stroke-opacity="0.7" stroke-width="1"/>
+    <line x1="36" y1="38" x2="54" y2="38" stroke="#EA580C" stroke-width="1.6"/>
+    <line x1="36" y1="38" x2="46" y2="54" stroke="#C2410C" stroke-width="1.6"/>
+    <line x1="54" y1="38" x2="46" y2="54" stroke="#FF7A18" stroke-width="1.6"/>
+    <circle cx="36" cy="38" r="4" fill="#FDBA74"/>
+    <circle cx="54" cy="38" r="4" fill="#FF7A18"/>
+    <circle cx="46" cy="54" r="4.5" fill="#EA580C"/>
+
+    <circle class="p2" cx="348" cy="46" r="4" fill="#FDBA74"/>
+
+    <text x="24" y="99" class="sans" font-size="18" font-weight="700" fill="#F3F4F6">Data Science &amp; AI / ML</text>
+    <text x="24" y="124" class="sans" font-size="13" fill="#9CA3AF">Exploring Python data workflows,</text>
+    <text x="24" y="142" class="sans" font-size="13" fill="#9CA3AF">machine learning &amp; intelligent tools.</text>
+
+    <!-- Bottom mini tags -->
+    <rect x="24" y="159" width="60" height="24" rx="5" fill="#1D2129" stroke="#333946" stroke-width="1"/>
+    <text x="54" y="175" text-anchor="middle" class="mono" font-size="10.5" fill="#FDBA74">Python</text>
+    <rect x="92" y="159" width="64" height="24" rx="5" fill="#1D2129" stroke="#333946" stroke-width="1"/>
+    <text x="124" y="175" text-anchor="middle" class="mono" font-size="10.5" fill="#E5E7EB">Jupyter</text>
+    <rect x="164" y="159" width="58" height="24" rx="5" fill="#1D2129" stroke="#333946" stroke-width="1"/>
+    <text x="193" y="175" text-anchor="middle" class="mono" font-size="10.5" fill="#E5E7EB">Pandas</text>
+    <rect x="230" y="159" width="64" height="24" rx="5" fill="#1D2129" stroke="#333946" stroke-width="1"/>
+    <text x="262" y="175" text-anchor="middle" class="mono" font-size="10.5" fill="#E5E7EB">sklearn</text>
+  </g>
+
+  <!-- Card 3: Minecraft Servers -->
+  <g transform="translate(812, 12)">
+    <rect width="380" height="200" rx="14" fill="url(#cardBg)" stroke="#9A3412" stroke-opacity="0.7" stroke-width="1.2"/>
+    <rect x="24" y="0" width="332" height="3.5" rx="2" fill="url(#topAccent3)"/>
+
+    <!-- Icon box: Voxel block -->
+    <rect x="24" y="24" width="44" height="44" rx="10" fill="#23140E" stroke="#FF7A18" stroke-opacity="0.65" stroke-width="1"/>
+    <polygon points="46,32 59,39.5 46,47 33,39.5" fill="#FDBA74"/>
+    <polygon points="33,39.5 46,47 46,61 33,53.5" fill="#FF7A18"/>
+    <polygon points="46,47 59,39.5 59,53.5 46,61" fill="#9A3412"/>
+
+    <circle class="p3" cx="348" cy="46" r="4" fill="#EA580C"/>
+
+    <text x="24" y="99" class="sans" font-size="18" font-weight="700" fill="#F3F4F6">Minecraft Server Dev</text>
+    <text x="24" y="124" class="sans" font-size="13" fill="#9CA3AF">Server setup, proxy architecture,</text>
+    <text x="24" y="142" class="sans" font-size="13" fill="#9CA3AF">optimization &amp; plugin management.</text>
+
+    <!-- Bottom mini tags -->
+    <rect x="24" y="159" width="54" height="24" rx="5" fill="#23150F" stroke="#9A3412" stroke-opacity="0.75" stroke-width="1"/>
+    <text x="51" y="175" text-anchor="middle" class="mono" font-size="10.5" fill="#FFB36B">Paper</text>
+    <rect x="86" y="159" width="60" height="24" rx="5" fill="#23150F" stroke="#9A3412" stroke-opacity="0.75" stroke-width="1"/>
+    <text x="116" y="175" text-anchor="middle" class="mono" font-size="10.5" fill="#FFB36B">Spigot</text>
+    <rect x="154" y="159" width="70" height="24" rx="5" fill="#1D2129" stroke="#333946" stroke-width="1"/>
+    <text x="189" y="175" text-anchor="middle" class="mono" font-size="10.5" fill="#E5E7EB">Velocity</text>
+    <rect x="232" y="159" width="56" height="24" rx="5" fill="#1D2129" stroke="#333946" stroke-width="1"/>
+    <text x="260" y="175" text-anchor="middle" class="mono" font-size="10.5" fill="#E5E7EB">Linux</text>
+  </g>
+</svg>
